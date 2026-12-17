@@ -6,6 +6,7 @@ student_photos/
 
 # Local configuration and synced workspace material
 .flask_secret_key
+.masterkey_secret
 .env
 sources/
 AGENTS.md
